@@ -1,4 +1,4 @@
-# Hola, soy Ignacio Mella 👋
+# Hola, soy Ignacio Mella
 
 **Ingeniero en Informática (Duoc UC, 2026) · Desarrollador Full Stack** · Santiago, Chile
 
@@ -6,20 +6,20 @@ Desarrollo productos web y móviles que convierten procesos complejos en herrami
 un simulador que explica cuánto cuesta realmente un crédito o una app que registra visitas sin conexión.
 Me gusta llevar un proyecto de punta a punta: arquitectura, base de datos, interfaz, pruebas y despliegue.
 
-> 🇬🇧 Computer Engineer and Full Stack Developer from Chile. Web, mobile, data and AI. The portfolio is also in English.
+> Computer Engineer and Full Stack Developer from Chile. Web, mobile, data and AI. The portfolio is also in English.
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-0b1f44?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portafolio-ydpwxe.amplify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ignacio-mella-cordero/)
 [![Email](https://img.shields.io/badge/Email-1e90ff?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ignaciomella.2008@gmail.com)
 [![CV](https://img.shields.io/badge/Descargar_CV-ffffff?style=for-the-badge&logo=readdotcv&logoColor=0b1f44)](https://portafolio-ydpwxe.amplify.app/docs/cv.pdf)
 
-## 📌 Ahora mismo
+## Ahora mismo
 
-- 🟢 **Abierto a oportunidades** en desarrollo de software: web, móvil o con datos.
-- 🔨 Construyendo **NotaClara** (herramientas para docentes, con pruebas e2e) y **AprendoJugando** (app de idiomas español–filipino).
-- 📍 Santiago, Chile · español nativo, inglés avanzado.
+- **Abierto a oportunidades** en desarrollo de software: web, móvil o con datos.
+- Construyendo **NotaClara** (herramientas para docentes, con pruebas e2e) y **AprendoJugando** (app de idiomas español–filipino).
+- Santiago, Chile · español nativo, inglés avanzado.
 
-## 🚀 Proyectos destacados
+## Proyectos destacados
 
 | Proyecto | Qué es | Stack |
 | --- | --- | --- |
@@ -32,7 +32,7 @@ Me gusta llevar un proyecto de punta a punta: arquitectura, base de datos, inter
 
 Los proyectos sin enlace a GitHub tienen el código privado; sus capturas y detalles están en el [portafolio](https://portafolio-ydpwxe.amplify.app/proyectos/).
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 **Lenguajes**
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
@@ -62,7 +62,7 @@ Los proyectos sin enlace a GitHub tienen el código privado; sus capturas y deta
 ![Git](https://img.shields.io/badge/Git-F05033?style=flat&logo=git&logoColor=white)
 ![Scrum](https://img.shields.io/badge/Scrum_y_Kanban-0b1f44?style=flat&logo=jira&logoColor=white)
 
-## 🧭 Trayectoria
+## Trayectoria
 
 - **Desarrollador de software · STO Institute** (2025 – 2026): plataforma de Duoc UC con Sto Chile, presentada en Edifica 2026.
 - **Líder del CITT · Duoc UC** (2024 – 2026): coordiné los tracks tecnológicos del Centro de Innovación y Transferencia Tecnológica.
