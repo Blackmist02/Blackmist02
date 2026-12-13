@@ -11,19 +11,26 @@ Me gusta llevar un proyecto de punta a punta: arquitectura, base de datos, inter
 [![Portafolio](https://img.shields.io/badge/Portafolio-0b1f44?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portafolio-ydpwxe.amplify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ignacio-mella-cordero/)
 [![Email](https://img.shields.io/badge/Email-1e90ff?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ignaciomella.2008@gmail.com)
+[![CV](https://img.shields.io/badge/Descargar_CV-ffffff?style=for-the-badge&logo=readdotcv&logoColor=0b1f44)](https://portafolio-ydpwxe.amplify.app/docs/cv.pdf)
+
+## 📌 Ahora mismo
+
+- 🟢 **Abierto a oportunidades** en desarrollo de software: web, móvil o con datos.
+- 🔨 Construyendo **NotaClara** (herramientas para docentes, con pruebas e2e) y **AprendoJugando** (app de idiomas español–filipino).
+- 📍 Santiago, Chile · español nativo, inglés avanzado.
 
 ## 🚀 Proyectos destacados
 
 | Proyecto | Qué es | Stack |
 | --- | --- | --- |
-| [**NexuStock**](https://portafolio-ydpwxe.amplify.app/proyecto/?id=nexustock) | Inventario con predicción de demanda por machine learning para carnicerías independientes. Mi proyecto de título. | Next.js · Express · PostgreSQL · Python · Docker |
+| [**NexuStock**](https://github.com/Blackmist02/NexuStock) | Inventario con predicción de demanda por machine learning para carnicerías independientes. Mi proyecto de título. [Demo](https://nexustock-omega.vercel.app) · [Ficha](https://portafolio-ydpwxe.amplify.app/proyecto/?id=nexustock) | Next.js · Express · PostgreSQL · Python · Docker |
 | [**STO Institute**](https://portafolio-ydpwxe.amplify.app/proyecto/?id=sto-institute) | Portal de capacitación Duoc UC × Sto Chile con calculadora de zona térmica. Presentado en la feria Edifica 2026. | React · TypeScript · Express · PostgreSQL |
-| [**Trazabilidad**](https://github.com/Blackmist02/Trazabilidad) | PWA que registra visitas a un stand escaneando QR, con OCR en el dispositivo y funcionamiento sin conexión. | TypeScript · Supabase · tesseract.js |
+| [**Trazabilidad**](https://github.com/Blackmist02/Trazabilidad) | PWA que registra visitas a un stand escaneando QR, con OCR en el dispositivo y funcionamiento sin conexión. Usada en Edifica 2026. [App](https://blackmist02.github.io/Trazabilidad/) · [Ficha](https://portafolio-ydpwxe.amplify.app/proyecto/?id=trazabilidad) | TypeScript · Supabase · tesseract.js |
 | [**CuotaClara**](https://portafolio-ydpwxe.amplify.app/proyecto/?id=cuotaclara) | Simulador de créditos de consumo en Chile: cuota, CAE, impuesto de timbres y prepago. | React · TypeScript · Vitest |
 | [**Linaje**](https://portafolio-ydpwxe.amplify.app/proyecto/?id=linaje) | Simulación de una aldea donde cada habitante aprende con aprendizaje por refuerzo. | TypeScript · Canvas · Web Workers |
 | [**Oxide**](https://portafolio-ydpwxe.amplify.app/proyecto/?id=oxide) | Reproductor de escritorio para Spotify, con mini reproductor y disco flotante. | Rust · Tauri 2 |
 
-Más proyectos, capturas y detalles en el [portafolio](https://portafolio-ydpwxe.amplify.app/proyectos/).
+Los proyectos sin enlace a GitHub tienen el código privado; sus capturas y detalles están en el [portafolio](https://portafolio-ydpwxe.amplify.app/proyectos/).
 
 ## 🛠️ Tecnologías
 
@@ -63,5 +70,9 @@ Más proyectos, capturas y detalles en el [portafolio](https://portafolio-ydpwxe
 - **Ingeniería en Informática · Duoc UC**: egresado en 2026.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Blackmist02/Blackmist02/output/snake.svg" alt="Serpiente que recorre mi gráfico de contribuciones" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Blackmist02/Blackmist02/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Blackmist02/Blackmist02/output/snake-light.svg">
+    <img src="https://raw.githubusercontent.com/Blackmist02/Blackmist02/output/snake.svg" alt="Serpiente que recorre mi gráfico de contribuciones">
+  </picture>
 </p>
